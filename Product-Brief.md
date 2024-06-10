@@ -26,3 +26,40 @@ Goals
 6. Enhance the CI/CD pipeline using AWS CDK to build out a publicly website hosted in AWS via S3
 
 # Requirements
+
+<table>
+  <thead>
+    <tr>
+      <th>Requirement</th>
+      <th>Issue(s)</th>
+      <th>Notes</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td colspan="3"><a href="">Milestone #1 - Layout & Styling</a></td>
+    </tr>
+    <tr>
+      <td>Header
+        <ul>
+          <li>Caterpillar logo</li>
+          <li>Application name</li>
+          <li>Branded with Caterpillar coloring</li>
+          <li>Dropdown with list of equipment categories</li>
+          <li>Icon for access to unit system modal</li>
+        </ul>
+      </td>
+      <td>
+        <ul>
+          <li>https://github.com/Svjard/catcards/issues/1</li>
+          <li>https://github.com/Svjard/catcards/issues/2</li>
+          <li>https://github.com/Svjard/catcards/issues/3</li>
+          <li>https://github.com/Svjard/catcards/issues/4</li>
+        </ul>
+      </td>
+      <td>
+        <i>Remember for the first milestone we are only focused on layout and style so just use placeholder text for your dropdown.</i>
+      </td>
+    </tr>
+  </tbody>
+</table>
