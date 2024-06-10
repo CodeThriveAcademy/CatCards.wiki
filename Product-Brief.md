@@ -37,7 +37,7 @@ Goals
   </thead>
   <tbody>
     <tr>
-      <td colspan="3"><a href="">Milestone #1 - Layout & Styling</a></td>
+      <td colspan="3"><a href="https://github.com/Svjard/catcards/milestone/1">Milestone #1 - Layout & Styling</a></td>
     </tr>
     <tr>
       <td>Header
@@ -51,10 +51,10 @@ Goals
       </td>
       <td>
         <ul>
-          <li>https://github.com/Svjard/catcards/issues/1</li>
-          <li>https://github.com/Svjard/catcards/issues/2</li>
-          <li>https://github.com/Svjard/catcards/issues/3</li>
-          <li>https://github.com/Svjard/catcards/issues/4</li>
+          <li><a href="https://github.com/Svjard/catcards/issues/1">Header - Logo and App Name</a></li>
+          <li><a href="https://github.com/Svjard/catcards/issues/2">Header - Category Dropdown</a></li>
+          <li><a href="https://github.com/Svjard/catcards/issues/3">Header - Unit System Icon</a></li>
+          <li><a href="https://github.com/Svjard/catcards/issues/4">Container - Layout Container for Multiple Cards</a></li>
         </ul>
       </td>
       <td>
