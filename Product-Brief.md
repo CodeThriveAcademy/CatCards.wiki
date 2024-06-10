@@ -54,12 +54,57 @@ Goals
           <li><a href="https://github.com/Svjard/catcards/issues/1">Header - Logo and App Name</a></li>
           <li><a href="https://github.com/Svjard/catcards/issues/2">Header - Category Dropdown</a></li>
           <li><a href="https://github.com/Svjard/catcards/issues/3">Header - Unit System Icon</a></li>
-          <li><a href="https://github.com/Svjard/catcards/issues/4">Container - Layout Container for Multiple Cards</a></li>
         </ul>
       </td>
       <td>
         <i>Remember for the first milestone we are only focused on layout and style so just use placeholder text for your dropdown.</i>
       </td>
+    </tr>
+    <tr>
+      <td>Container <ul><li>Search Input</li></ul></td>
+      <td>
+        <ul>
+          <li><a href="https://github.com/Svjard/catcards/issues/4">Container - Layout Container for Multiple Cards</a></li>
+          <li><a href="https://github.com/Svjard/catcards/issues/5">Container - Search Input</a></li>
+        </ul>
+      </td>
+      <td><i>Recommend focusing on using Flexbox for layout everywhere</i></td>
+    </tr>
+    <tr>
+      <td>Card Front</td>
+      <td>
+        <ul>
+          <li><a href="https://github.com/Svjard/catcards/issues/6">Card - Front Layout</a></li>
+        </ul>
+      </td>
+      <td><i>The card is meant to give you a pattern you can follow but if you want to get a bit creative with it, go for it!</i></td>
+    </tr>
+    <tr>
+      <td>Card Back</td>
+      <td>
+        <ul>
+          <li><a href="https://github.com/Svjard/catcards/issues/7">Card - Back Layout</a></li>
+        </ul>
+      </td>
+      <td>&nbsp;</td>
+    </tr>
+    <tr>
+      <td>Mobile Friendly</td>
+      <td>
+        <ul>
+          <li><a href="https://github.com/Svjard/catcards/issues/8">Mobile Friendly</a></li>
+        </ul>
+      </td>
+      <td>Put to use your responsive design skills and make the application work in for mobile screen sizes.</td>
+    </tr>
+    <tr>
+      <td>Unit System Modal</td>
+      <td>
+        <ul>
+          <li><a href="https://github.com/Svjard/catcards/issues/9">Modal - Unit System</a></li>
+        </ul>
+      </td>
+      <td>&nbsp;</td>
     </tr>
   </tbody>
 </table>
