@@ -206,6 +206,18 @@ Goals
       <td colspan="3"><a href="https://github.com/Svjard/catcards/milestone/4">Milestone 4 - End-to-End Tests</a></td>
     </tr>
     <tr>
+      <td>Cypress Tests<ul><li>Header</li><li>Unit System Modal</li><li>Search</li><li>Card</li></ul></td>
+      <td>
+        <ul>
+          <li><a href="https://github.com/Svjard/catcards/issues/20">E2E - Header</a></li>
+          <li><a href="https://github.com/Svjard/catcards/issues/21">E2E - Unit System Modal</a></li>
+          <li><a href="https://github.com/Svjard/catcards/issues/22">E2E - Search</a></li>
+          <li><a href="https://github.com/Svjard/catcards/issues/23">E2E - Card</a></li>
+        </ul>
+      </td>
+      <td>&nbsp;</td>
+    </tr>
+    <tr>
       <td colspan="3"><a href="https://github.com/Svjard/catcards/milestone/5">Milestone 5 - Pipeline</a></td>
     </tr>
     <tr>
