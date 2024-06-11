@@ -209,7 +209,35 @@ Goals
       <td colspan="3"><a href="https://github.com/Svjard/catcards/milestone/5">Milestone 5 - Pipeline</a></td>
     </tr>
     <tr>
+      <td>Pipeline setup</td>
+      <td>
+        <ul>
+          <li><a href="https://github.com/Svjard/catcards/issues/24">Pipeline - Lint Step</a></li>
+          <li><a href="https://github.com/Svjard/catcards/issues/25">Pipeline - Cypress Step</a></li>
+        </ul>
+      </td>
+      <td>&nbsp;</td>
+    </tr>
+    <tr>
       <td colspan="3"><a href="https://github.com/Svjard/catcards/milestone/6">Milestone 6 - Deployment/AWS</a></td>
+    </tr>
+    <tr>
+      <td>Setting up the needed infrastructure</td>
+      <td>
+        <ul>
+          <li><a href="https://github.com/Svjard/catcards/issues/26">Deployment - Build out deployment infrastructure via AWS CDK</a></li>
+        </ul>
+      </td>
+      <td>&nbsp;</td>
+    </tr>
+    <tr>
+      <td>Adding deployment step to the pipeline</td>
+      <td>
+        <ul>
+          <li><a href="https://github.com/Svjard/catcards/issues/27">Deployment - Add deployment step to pipeline</a></li>
+        </ul>
+      </td>
+      <td>&nbsp;</td>
     </tr>
   </tbody>
 </table>
