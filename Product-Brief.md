@@ -37,7 +37,7 @@ Goals
   </thead>
   <tbody>
     <tr>
-      <td colspan="3"><a href="https://github.com/Svjard/catcards/milestone/1">Milestone #1 - Layout & Styling</a></td>
+      <td colspan="3"><a href="https://github.com/Svjard/catcards/milestone/1">Milestone 1 - Basic Layout / Styling</a></td>
     </tr>
     <tr>
       <td>Header
@@ -105,6 +105,43 @@ Goals
         </ul>
       </td>
       <td>&nbsp;</td>
+    </tr>
+    <tr>
+      <td colspan="3"><a href="https://github.com/Svjard/catcards/milestone/2">Milestone 2 - Dynamic Population</a></td>
+    </tr>
+    <tr>
+      <td>Populate the category dropdown list with all unique categories</td>
+      <td>
+        <ul>
+          <li><a href="https://github.com/Svjard/catcards/issues/10">Auto-populate Category Dropdown</a></li>
+        </ul>
+      </td>
+      <td>&nbsp;</td>
+    </tr>
+    <tr>
+      <td>Auto-populate Card Content<ul><li>Front-side<ul><li>Equipment Name</li><li>Equipment Image</li><li>Primary specifications list</li></ul><li>Back-side</li><ul><li>Dropdown of specification categories</li><li>List of specifications: title | value</li></ul></ul>
+--
+
+
+</td>
+      <td>
+        <ul>
+          <li><a href="https://github.com/Svjard/catcards/issues/11">Auto-populate Equipment Cards</a></li>
+        </ul>
+      </td>
+      <td>&nbsp;</td>
+    </tr>
+    <tr>
+      <td colspan="3"><a href="https://github.com/Svjard/catcards/milestone/3">Milestone 3 - Interactions</a></td>
+    </tr>
+    <tr>
+      <td colspan="3"><a href="https://github.com/Svjard/catcards/milestone/4">Milestone 4 - End-to-End Tests</a></td>
+    </tr>
+    <tr>
+      <td colspan="3"><a href="https://github.com/Svjard/catcards/milestone/5">Milestone 5 - Pipeline</a></td>
+    </tr>
+    <tr>
+      <td colspan="3"><a href="https://github.com/Svjard/catcards/milestone/6">Milestone 6 - Deployment/AWS</a></td>
     </tr>
   </tbody>
 </table>
