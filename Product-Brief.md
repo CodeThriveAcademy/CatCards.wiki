@@ -119,11 +119,7 @@ Goals
       <td>&nbsp;</td>
     </tr>
     <tr>
-      <td>Auto-populate Card Content<ul><li>Front-side<ul><li>Equipment Name</li><li>Equipment Image</li><li>Primary specifications list</li></ul><li>Back-side</li><ul><li>Dropdown of specification categories</li><li>List of specifications: title | value</li></ul></ul>
---
-
-
-</td>
+      <td>Auto-populate Card Content<ul><li>Front-side<ul><li>Equipment Name</li><li>Equipment Image</li><li>Primary specifications list</li></ul><li>Back-side</li><ul><li>Dropdown of specification categories</li><li>List of specifications: title | value</li></ul></ul></td>
       <td>
         <ul>
           <li><a href="https://github.com/Svjard/catcards/issues/11">Auto-populate Equipment Cards</a></li>
@@ -133,6 +129,78 @@ Goals
     </tr>
     <tr>
       <td colspan="3"><a href="https://github.com/Svjard/catcards/milestone/3">Milestone 3 - Interactions</a></td>
+    </tr> 
+    <tr>
+      <td>Changing category dropdown</td>
+      <td>
+        <ul>
+          <li><a href="https://github.com/Svjard/catcards/issues/12">Category Drop-down - onChange</a></li>
+        </ul>
+      </td>
+      <td>&nbsp;</td>
+    </tr>
+    <tr>
+      <td>Clicking the specifications button</td>
+      <td>
+        <ul>
+          <li><a href="https://github.com/Svjard/catcards/issues/13">Specifications Button - onClick</a></li>
+        </ul>
+      </td>
+      <td>&nbsp;</td>
+    </tr>
+    <tr>
+      <td>Clicking the back button</td>
+      <td>
+        <ul>
+          <li><a href="https://github.com/Svjard/catcards/issues/14">Back Button - onClick</a></li>
+        </ul>
+      </td>
+      <td>&nbsp;</td>
+    </tr>
+    <tr>
+      <td>Changing the specifications category dropdown</td>
+      <td>
+        <ul>
+          <li><a href="https://github.com/Svjard/catcards/issues/15">Specifications Category Drop-down - onChange</a></li>
+        </ul>
+      </td>
+      <td>&nbsp;</td>
+    </tr>
+    <tr>
+      <td>Changing the search input</td>
+      <td>
+        <ul>
+          <li><a href="https://github.com/Svjard/catcards/issues/16">Search Input - onKeyup</a></li>
+        </ul>
+      </td>
+      <td>&nbsp;</td>
+    </tr>
+    <tr>
+      <td>Toggling modal visibility clicking icon</td>
+      <td>
+        <ul>
+          <li><a href="https://github.com/Svjard/catcards/issues/17">Unit System Modal icon - onClick</a></li>
+        </ul>
+      </td>
+      <td>&nbsp;</td>
+    </tr>
+    <tr>
+      <td>Closing modal</td>
+      <td>
+        <ul>
+          <li><a href="https://github.com/Svjard/catcards/issues/18">Unit System Modal - onClose</a></li>
+        </ul>
+      </td>
+      <td>&nbsp;</td>
+    </tr>
+    <tr>
+      <td>Changing unit system</td>
+      <td>
+        <ul>
+          <li><a href="https://github.com/Svjard/catcards/issues/19">Unit System Modal - onChange</a></li>
+        </ul>
+      </td>
+      <td>&nbsp;</td>
     </tr>
     <tr>
       <td colspan="3"><a href="https://github.com/Svjard/catcards/milestone/4">Milestone 4 - End-to-End Tests</a></td>
